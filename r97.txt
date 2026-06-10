@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/kazukii1/adoptme/refs/heads/main/script"))()
